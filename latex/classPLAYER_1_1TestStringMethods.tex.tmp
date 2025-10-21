@@ -1,0 +1,27 @@
+\hypertarget{classPLAYER_1_1TestStringMethods}{}\doxysection{PLAYER.\+Test\+String\+Methods Class Reference}
+\label{classPLAYER_1_1TestStringMethods}\index{PLAYER.TestStringMethods@{PLAYER.TestStringMethods}}
+
+
+Inheritance diagram for PLAYER.\+Test\+String\+Methods\+:
+% FIG 0
+
+
+Collaboration diagram for PLAYER.\+Test\+String\+Methods\+:
+% FIG 1
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPLAYER_1_1TestStringMethods_aa27ede720de7ff3a4e386b1bda7a33f9}\label{classPLAYER_1_1TestStringMethods_aa27ede720de7ff3a4e386b1bda7a33f9}} 
+def {\bfseries test\+\_\+wordle\+\_\+reset\+\_\+guesses\+\_\+count} (self)
+\item 
+\mbox{\Hypertarget{classPLAYER_1_1TestStringMethods_a8378a8671a3ee35dc37ca27a8519d970}\label{classPLAYER_1_1TestStringMethods_a8378a8671a3ee35dc37ca27a8519d970}} 
+def {\bfseries test\+\_\+wordle\+\_\+reset\+\_\+current\+\_\+guess\+\_\+string} (self)
+\item 
+\mbox{\Hypertarget{classPLAYER_1_1TestStringMethods_aeea66ec269b5bbf1f958a3ca0b167736}\label{classPLAYER_1_1TestStringMethods_aeea66ec269b5bbf1f958a3ca0b167736}} 
+def {\bfseries test\+\_\+wordle\+\_\+reset\+\_\+game\+\_\+result} (self)
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{PLAYER_8py}{PLAYER.\+py}}\end{DoxyCompactItemize}

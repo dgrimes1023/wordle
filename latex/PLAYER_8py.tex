@@ -1,0 +1,296 @@
+\hypertarget{PLAYER_8py}{}\doxysection{PLAYER.\+py File Reference}
+\label{PLAYER_8py}\index{PLAYER.py@{PLAYER.py}}
+
+
+Defines the main driver program for Wrodle.  
+
+
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classPLAYER_1_1Letter}{PLAYER.\+Letter}}
+\item 
+class \mbox{\hyperlink{classPLAYER_1_1Alphabet}{PLAYER.\+Alphabet}}
+\item 
+class \mbox{\hyperlink{classPLAYER_1_1TestStringMethods}{PLAYER.\+Test\+String\+Methods}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a3fed286e3965c701032646eb6853e58a}\label{PLAYER_8py_a3fed286e3965c701032646eb6853e58a}} 
+def {\bfseries PLAYER.\+check\+\_\+guess} (guess\+\_\+to\+\_\+check)
+\item 
+def \mbox{\hyperlink{PLAYER_8py_a4a9f431b60aa6f8b024b08bd3fedfad8}{PLAYER.\+find\+\_\+all\+\_\+letters}} ()
+\begin{DoxyCompactList}\small\item\em Function marks down all letters used in word. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{PLAYER_8py_ab90099652e2668742756d2039c652073}\label{PLAYER_8py_ab90099652e2668742756d2039c652073}} 
+def {\bfseries PLAYER.\+reset\+\_\+letters} ()
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ad86d4b58296679dbfd00f6faf9830999}\label{PLAYER_8py_ad86d4b58296679dbfd00f6faf9830999}} 
+def {\bfseries PLAYER.\+create\+\_\+new\+\_\+letter} ()
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a1b569320c5284c7a56f045090230b0b5}\label{PLAYER_8py_a1b569320c5284c7a56f045090230b0b5}} 
+def {\bfseries PLAYER.\+delete\+\_\+letter} ()
+\item 
+def \mbox{\hyperlink{PLAYER_8py_ad54816d66eafe3f359451ceaa9748642}{PLAYER.\+play\+\_\+again}} ()
+\begin{DoxyCompactList}\small\item\em This function is called to offer the user to play again. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{PLAYER_8py_a0d7c2be512d2112973d5efa6ebde7c22}\label{PLAYER_8py_a0d7c2be512d2112973d5efa6ebde7c22}} 
+def {\bfseries PLAYER.\+wordle\+\_\+reset} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a8e9004154105a445bb1135f48a1ea70d}\label{PLAYER_8py_a8e9004154105a445bb1135f48a1ea70d}} 
+{\bfseries PLAYER.\+WIDTH}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a988bc758613f98f424563c239a0e750c}\label{PLAYER_8py_a988bc758613f98f424563c239a0e750c}} 
+{\bfseries PLAYER.\+HEIGHT}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a12cb4f539b2382c3d405eadd3227ce90}\label{PLAYER_8py_a12cb4f539b2382c3d405eadd3227ce90}} 
+{\bfseries PLAYER.\+SCREEN} = pygame.\+display.\+set\+\_\+mode((WIDTH, HEIGHT))
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a609e5c3af401e73a46a858ca891715e3}\label{PLAYER_8py_a609e5c3af401e73a46a858ca891715e3}} 
+{\bfseries PLAYER.\+BACKGROUND} = pygame.\+image.\+load(\char`\"{}design/Starting Tiles.\+png\char`\"{})
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a48281f8fedaafdf9fd4c0f0050501d4b}\label{PLAYER_8py_a48281f8fedaafdf9fd4c0f0050501d4b}} 
+{\bfseries PLAYER.\+BACKGROUND\+\_\+\+RECTANGLE} = BACKGROUND.\+get\+\_\+rect(center=(375, 300))
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aae8191e76cc246c31a08f47eec3b3fca}\label{PLAYER_8py_aae8191e76cc246c31a08f47eec3b3fca}} 
+{\bfseries PLAYER.\+ICON} = pygame.\+image.\+load(\char`\"{}design/Icon.\+png\char`\"{})
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a8de8340f625b344010c0922e078c48f6}\label{PLAYER_8py_a8de8340f625b344010c0922e078c48f6}} 
+string {\bfseries PLAYER.\+GREEN} = \char`\"{}\#6aaa64\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5ce5bfab4fa896420144b88daec56266}\label{PLAYER_8py_a5ce5bfab4fa896420144b88daec56266}} 
+string {\bfseries PLAYER.\+YELLOW} = \char`\"{}\#c9b458\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a0369874fcb2a7bd3737b0bae463f7f7a}\label{PLAYER_8py_a0369874fcb2a7bd3737b0bae463f7f7a}} 
+string {\bfseries PLAYER.\+GREY} = \char`\"{}\#787c7e\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aa22f533e09418a64836218c741c98584}\label{PLAYER_8py_aa22f533e09418a64836218c741c98584}} 
+string {\bfseries PLAYER.\+OUTLINE} = \char`\"{}\#d3d6da\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ab399b2231c6600507c537af06bfcb2d0}\label{PLAYER_8py_ab399b2231c6600507c537af06bfcb2d0}} 
+string {\bfseries PLAYER.\+FILLED\+\_\+\+OUTLINE} = \char`\"{}\#878a8c\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ade2bcd632f3fdd3d8d14bc88137e7738}\label{PLAYER_8py_ade2bcd632f3fdd3d8d14bc88137e7738}} 
+{\bfseries PLAYER.\+CORRECT\+\_\+\+WORD} = random.\+choice(ANSWERS)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a20cab113aab69e4eb570853702b65417}\label{PLAYER_8py_a20cab113aab69e4eb570853702b65417}} 
+list {\bfseries PLAYER.\+ALPHABET} = \mbox{[}\char`\"{}QWERTYUIOP\char`\"{}, \char`\"{}ASDFGHJKL\char`\"{}, \char`\"{}ZXCVBNM\char`\"{}\mbox{]}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a6a123b7c689e8b03555b1be01dff100a}\label{PLAYER_8py_a6a123b7c689e8b03555b1be01dff100a}} 
+{\bfseries PLAYER.\+LETTER\+\_\+\+FONT} = pygame.\+font.\+Font(\char`\"{}design/Brontidevp\+Demo\+Style2-\/ZV8\+E3.\+otf\char`\"{}, 50)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a783e318c72cda73c6028419b66f304d9}\label{PLAYER_8py_a783e318c72cda73c6028419b66f304d9}} 
+tuple {\bfseries PLAYER.\+window} = (750, 1000)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a7ec664c9e147c0b1a6b737f4b8fbda3c}\label{PLAYER_8py_a7ec664c9e147c0b1a6b737f4b8fbda3c}} 
+{\bfseries PLAYER.\+screen} = pygame.\+display.\+set\+\_\+mode(window)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a23928d741897d5fb1c981dbf60e89d36}\label{PLAYER_8py_a23928d741897d5fb1c981dbf60e89d36}} 
+tuple {\bfseries PLAYER.\+color} = (255, 255, 255)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a67c5bc54ca5c5f18a680e9e664b18e21}\label{PLAYER_8py_a67c5bc54ca5c5f18a680e9e664b18e21}} 
+tuple {\bfseries PLAYER.\+color\+\_\+static} = (170, 170, 170)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ada4c22a91ef7b7fac91ece18b6cda56c}\label{PLAYER_8py_ada4c22a91ef7b7fac91ece18b6cda56c}} 
+tuple {\bfseries PLAYER.\+color\+\_\+dynamic} = (140, 140, 140)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ae9ee3cd45ecb31c39a90ce325f224850}\label{PLAYER_8py_ae9ee3cd45ecb31c39a90ce325f224850}} 
+{\bfseries PLAYER.\+font} = pygame.\+font.\+Font(None, 30)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a332fc727abae2538a359d6348118d526}\label{PLAYER_8py_a332fc727abae2538a359d6348118d526}} 
+int {\bfseries PLAYER.\+button\+\_\+width} = 150
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aad11702d0e8e6f2e1db7e2fd72720c15}\label{PLAYER_8py_aad11702d0e8e6f2e1db7e2fd72720c15}} 
+int {\bfseries PLAYER.\+button\+\_\+height} = 50
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5e2319f30ec1d647e34de921dd72e541}\label{PLAYER_8py_a5e2319f30ec1d647e34de921dd72e541}} 
+tuple {\bfseries PLAYER.\+button\+\_\+x} = (window\mbox{[}0\mbox{]} -\/ button\+\_\+width) / 2
+\item 
+\mbox{\Hypertarget{PLAYER_8py_acc45fedcd989d4af690f178c9c4575c1}\label{PLAYER_8py_acc45fedcd989d4af690f178c9c4575c1}} 
+tuple {\bfseries PLAYER.\+button\+\_\+y} = window\mbox{[}1\mbox{]} -\/ button\+\_\+height -\/ 40
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a6802eb00f211118cdb3e58b0783d175c}\label{PLAYER_8py_a6802eb00f211118cdb3e58b0783d175c}} 
+{\bfseries PLAYER.\+button\+\_\+surface} = pygame.\+Surface((button\+\_\+width, button\+\_\+height))
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a2590cc96dcb4a6bcfb254ae07bd0194f}\label{PLAYER_8py_a2590cc96dcb4a6bcfb254ae07bd0194f}} 
+{\bfseries PLAYER.\+text} = font.\+render(\textquotesingle{}Restart\textquotesingle{}, True, color)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a23b59cca9d5099c8df9e65c92c018ec9}\label{PLAYER_8py_a23b59cca9d5099c8df9e65c92c018ec9}} 
+{\bfseries PLAYER.\+text\+\_\+rect} = text.\+get\+\_\+rect(center=(button\+\_\+width / 2, button\+\_\+height / 2))
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5e9b8900724724d57cdc91cdf9d88952}\label{PLAYER_8py_a5e9b8900724724d57cdc91cdf9d88952}} 
+{\bfseries PLAYER.\+center}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5b4e5c16e4c43f93ead2af00ad2c1533}\label{PLAYER_8py_a5b4e5c16e4c43f93ead2af00ad2c1533}} 
+{\bfseries PLAYER.\+boundaries} = pygame.\+Rect(button\+\_\+x, button\+\_\+y, button\+\_\+width, button\+\_\+height)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a02976cf38e58845017adb50f1754d0f4}\label{PLAYER_8py_a02976cf38e58845017adb50f1754d0f4}} 
+int {\bfseries PLAYER.\+LETTER\+\_\+\+HORIZONTAL\+\_\+\+SPACING} = 85
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a58d3d7725b4936c0accef470f3d5950a}\label{PLAYER_8py_a58d3d7725b4936c0accef470f3d5950a}} 
+int {\bfseries PLAYER.\+LETTER\+\_\+\+VERTICAL\+\_\+\+SPACING} = 12
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a07e42588ed96c44ba5511753aac38044}\label{PLAYER_8py_a07e42588ed96c44ba5511753aac38044}} 
+int {\bfseries PLAYER.\+LETTER\+\_\+\+SIZE} = 75
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a2550115c9e9230ca0a36648d43f8306c}\label{PLAYER_8py_a2550115c9e9230ca0a36648d43f8306c}} 
+int {\bfseries PLAYER.\+a1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a87d6744e305f0f70c46c58f6a66f39fa}\label{PLAYER_8py_a87d6744e305f0f70c46c58f6a66f39fa}} 
+int {\bfseries PLAYER.\+b1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a1dfc478902cb37207e6fa4a0231d40ab}\label{PLAYER_8py_a1dfc478902cb37207e6fa4a0231d40ab}} 
+int {\bfseries PLAYER.\+c1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a668fd708727af474d651157f378bf5e5}\label{PLAYER_8py_a668fd708727af474d651157f378bf5e5}} 
+int {\bfseries PLAYER.\+d1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a8ceeac49c2a3c89d5b4bc37da226e698}\label{PLAYER_8py_a8ceeac49c2a3c89d5b4bc37da226e698}} 
+int {\bfseries PLAYER.\+e1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a05e6834fc5569e108c62545507199c67}\label{PLAYER_8py_a05e6834fc5569e108c62545507199c67}} 
+int {\bfseries PLAYER.\+f1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aa0c2aa2c226adbc9bcca49b2bcbb614a}\label{PLAYER_8py_aa0c2aa2c226adbc9bcca49b2bcbb614a}} 
+int {\bfseries PLAYER.\+g1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5ad95e51ee7201774cf0239bd585c9ea}\label{PLAYER_8py_a5ad95e51ee7201774cf0239bd585c9ea}} 
+int {\bfseries PLAYER.\+h1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5158dd0a2790f75eb940410fa2cdd704}\label{PLAYER_8py_a5158dd0a2790f75eb940410fa2cdd704}} 
+int {\bfseries PLAYER.\+i1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ac601798a89304413ca13022b6f6e5e17}\label{PLAYER_8py_ac601798a89304413ca13022b6f6e5e17}} 
+int {\bfseries PLAYER.\+j1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a4ec9a94f5c6fea8e7320f46d944e2463}\label{PLAYER_8py_a4ec9a94f5c6fea8e7320f46d944e2463}} 
+int {\bfseries PLAYER.\+k1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aa982e42554347d82602bdb9910d04bd5}\label{PLAYER_8py_aa982e42554347d82602bdb9910d04bd5}} 
+int {\bfseries PLAYER.\+l1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a08e6100790379e90c99c6524678315d2}\label{PLAYER_8py_a08e6100790379e90c99c6524678315d2}} 
+int {\bfseries PLAYER.\+m1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a443ebc36cc7e2153783f6003c43e23ea}\label{PLAYER_8py_a443ebc36cc7e2153783f6003c43e23ea}} 
+int {\bfseries PLAYER.\+n1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aac9763a32cbdca4fc67eef91700fd0b2}\label{PLAYER_8py_aac9763a32cbdca4fc67eef91700fd0b2}} 
+int {\bfseries PLAYER.\+o1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_abf40dba480e25b9741a399fe90851b3a}\label{PLAYER_8py_abf40dba480e25b9741a399fe90851b3a}} 
+int {\bfseries PLAYER.\+p1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ae2c823d390212ff0a720253b4994999c}\label{PLAYER_8py_ae2c823d390212ff0a720253b4994999c}} 
+int {\bfseries PLAYER.\+q1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_adf2f56206c24d266cc184bbf6ea7c1fe}\label{PLAYER_8py_adf2f56206c24d266cc184bbf6ea7c1fe}} 
+int {\bfseries PLAYER.\+r1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_aa09a9b20a26a530f485a88ea6dc2952e}\label{PLAYER_8py_aa09a9b20a26a530f485a88ea6dc2952e}} 
+int {\bfseries PLAYER.\+s1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ab4668bad237ed3d5a980eac60a7b852a}\label{PLAYER_8py_ab4668bad237ed3d5a980eac60a7b852a}} 
+int {\bfseries PLAYER.\+t1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a5d9acf0c294b5be97ea0c0d40460a03d}\label{PLAYER_8py_a5d9acf0c294b5be97ea0c0d40460a03d}} 
+int {\bfseries PLAYER.\+u1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a05b78380f4bb224deacc081bdb30fae4}\label{PLAYER_8py_a05b78380f4bb224deacc081bdb30fae4}} 
+int {\bfseries PLAYER.\+v1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ac209daeb801daebe2c33fe0d5cbda4cf}\label{PLAYER_8py_ac209daeb801daebe2c33fe0d5cbda4cf}} 
+int {\bfseries PLAYER.\+w1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a253ccd138ed11ee1a6a4ec740a5c12e1}\label{PLAYER_8py_a253ccd138ed11ee1a6a4ec740a5c12e1}} 
+int {\bfseries PLAYER.\+x1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ae12697dd4b36061526ddd73022f60536}\label{PLAYER_8py_ae12697dd4b36061526ddd73022f60536}} 
+int {\bfseries PLAYER.\+y1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a39f6a66e601af4f93b56795108cbd177}\label{PLAYER_8py_a39f6a66e601af4f93b56795108cbd177}} 
+int {\bfseries PLAYER.\+z1} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a064ce28fbe5f243245b27da85b210e3f}\label{PLAYER_8py_a064ce28fbe5f243245b27da85b210e3f}} 
+tuple {\bfseries PLAYER.\+list} = (\mbox{[}a1,b1,c1,d1,e1,f1,g1,h1,i1,j1,k1,l1,m1,n1,o1,p1,q1,r1,s1,t1,u1,v1,w1,x1,y1,z1\mbox{]})
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a46aa2044d43e9ffb23889c9c0ed9fa31}\label{PLAYER_8py_a46aa2044d43e9ffb23889c9c0ed9fa31}} 
+tuple {\bfseries PLAYER.\+list2} = (\mbox{[}\textquotesingle{}a\textquotesingle{},\textquotesingle{}b\textquotesingle{},\textquotesingle{}c\textquotesingle{},\textquotesingle{}d\textquotesingle{},\textquotesingle{}e\textquotesingle{},\textquotesingle{}f\textquotesingle{},\textquotesingle{}g\textquotesingle{},\textquotesingle{}h\textquotesingle{},\textquotesingle{}i\textquotesingle{},\textquotesingle{}j\textquotesingle{},\textquotesingle{}k\textquotesingle{},\textquotesingle{}l\textquotesingle{},\textquotesingle{}m\textquotesingle{},\textquotesingle{}n\textquotesingle{},\textquotesingle{}o\textquotesingle{},\textquotesingle{}p\textquotesingle{},\textquotesingle{}q\textquotesingle{},\textquotesingle{}r\textquotesingle{},\textquotesingle{}s\textquotesingle{},\textquotesingle{}t\textquotesingle{},\textquotesingle{}u\textquotesingle{},\textquotesingle{}v\textquotesingle{},\textquotesingle{}w\textquotesingle{},\textquotesingle{}x\textquotesingle{},\textquotesingle{}y\textquotesingle{},\textquotesingle{}z\textquotesingle{}\mbox{]})
+\item 
+\mbox{\Hypertarget{PLAYER_8py_ad0403e02c6ea8fa74924ef714bf70dec}\label{PLAYER_8py_ad0403e02c6ea8fa74924ef714bf70dec}} 
+int {\bfseries PLAYER.\+guesses\+\_\+count} = 0
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a7fcb336ce7af926a901d68487cfae7c9}\label{PLAYER_8py_a7fcb336ce7af926a901d68487cfae7c9}} 
+list {\bfseries PLAYER.\+guesses} = \mbox{[}\mbox{[}$\,$\mbox{]}\mbox{]} $\ast$ 6
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a211398854056a1f6c9ff42db46768922}\label{PLAYER_8py_a211398854056a1f6c9ff42db46768922}} 
+list {\bfseries PLAYER.\+current\+\_\+guess} = \mbox{[}$\,$\mbox{]}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a88c0f65ed3ae0a4083d470e74c1fa15f}\label{PLAYER_8py_a88c0f65ed3ae0a4083d470e74c1fa15f}} 
+string {\bfseries PLAYER.\+current\+\_\+guess\+\_\+string} = \char`\"{}\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a901504ddafb0f818e99c0c5b7d5fa504}\label{PLAYER_8py_a901504ddafb0f818e99c0c5b7d5fa504}} 
+float {\bfseries PLAYER.\+current\+\_\+letter\+\_\+background\+\_\+horizontal} = 167.\+5
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a64cd747442519a01634cb5e03c35ba7a}\label{PLAYER_8py_a64cd747442519a01634cb5e03c35ba7a}} 
+string {\bfseries PLAYER.\+game\+\_\+result} = \char`\"{}\char`\"{}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a3a2978849b8d0f24b39e6bb1fd473bd6}\label{PLAYER_8py_a3a2978849b8d0f24b39e6bb1fd473bd6}} 
+list {\bfseries PLAYER.\+keyboard} = \mbox{[}$\,$\mbox{]}
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a3f975e196e1d997b3016319802fd8690}\label{PLAYER_8py_a3f975e196e1d997b3016319802fd8690}} 
+{\bfseries PLAYER.\+new\+\_\+letter} = Alphabet(alphabet\+\_\+horizontal, alphabet\+\_\+vertical, letter)
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a161bbf75302a345e298bf87262abc0b9}\label{PLAYER_8py_a161bbf75302a345e298bf87262abc0b9}} 
+int {\bfseries PLAYER.\+alphabet\+\_\+horizontal} = 110
+\item 
+\mbox{\Hypertarget{PLAYER_8py_a756159828d883164f15bcccef031c7d7}\label{PLAYER_8py_a756159828d883164f15bcccef031c7d7}} 
+{\bfseries PLAYER.\+key\+\_\+pressed} = action.\+unicode.\+upper()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Defines the main driver program for Wrodle. 
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{PLAYER_8py_a4a9f431b60aa6f8b024b08bd3fedfad8}\label{PLAYER_8py_a4a9f431b60aa6f8b024b08bd3fedfad8}} 
+\index{PLAYER.py@{PLAYER.py}!find\_all\_letters@{find\_all\_letters}}
+\index{find\_all\_letters@{find\_all\_letters}!PLAYER.py@{PLAYER.py}}
+\doxysubsubsection{\texorpdfstring{find\_all\_letters()}{find\_all\_letters()}}
+{\footnotesize\ttfamily def PLAYER.\+find\+\_\+all\+\_\+letters (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Function marks down all letters used in word. 
+
+\begin{DoxyVerb}The function looks at each letter in the word and marks it down in an array of letters
+This is then used by other functions to determine what color to make the space if the letter is located in the
+word
+
+@param none
+@return none
+\end{DoxyVerb}
+ \mbox{\Hypertarget{PLAYER_8py_ad54816d66eafe3f359451ceaa9748642}\label{PLAYER_8py_ad54816d66eafe3f359451ceaa9748642}} 
+\index{PLAYER.py@{PLAYER.py}!play\_again@{play\_again}}
+\index{play\_again@{play\_again}!PLAYER.py@{PLAYER.py}}
+\doxysubsubsection{\texorpdfstring{play\_again()}{play\_again()}}
+{\footnotesize\ttfamily def PLAYER.\+play\+\_\+again (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+This function is called to offer the user to play again. 
+
+\begin{DoxyVerb}The function sets the game up to be restarted and resets pygame variables
+Fonts are set
+Play again button is created, centered, and displayed
+The correct word is shown to the player
+pygame gets updated
+
+@param none
+@return none
+\end{DoxyVerb}
+ 
